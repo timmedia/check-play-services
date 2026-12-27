@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/maintenance/yes/2025?style=flat-square" />
   <a href="https://www.npmjs.com/package/@timmedia/check-play-services"><img src="https://img.shields.io/npm/l/@timmedia/check-play-services?style=flat-square" /></a>
 <br>
   <a href="https://www.npmjs.com/package/@timmedia/check-play-services"><img src="https://img.shields.io/npm/dw/@timmedia/check-play-services?style=flat-square" /></a>
