@@ -43,6 +43,12 @@ This template is integrated with ESLint, Prettier, and SwiftLint. Using these to
 
 ## Publishing
 
+### Versioning
+
+The major version of this package follows the major version of Capacitor it supports: `9.x.x` supports Capacitor 9, `10.x.x` will support Capacitor 10, and so on. Minor and patch versions are independent of Capacitor's. Avoid breaking changes between Capacitor majors, as they cannot be signalled with a major version of their own.
+
+### Releasing
+
 There is a `prepublishOnly` hook in `package.json` which prepares the plugin before publishing, so all you need to do is run:
 
 ```shell
